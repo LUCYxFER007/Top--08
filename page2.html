@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minisweeper - Level 2</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-next-page="page3.html">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+
+    <header>
+        <h1>Level 2</h1>
+        <p class="subtitle">The search continues. Find "The Sweep Help" among the 100 blocks.</p>
+        <div class="timer-container">⏱️ <span id="timerDisplay">00:00</span></div>
+    </header>
+
+    <div class="game-container">
+        <div class="grid"></div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal-overlay" id="resultModal">
+        <div class="modal-content">
+            <div class="modal-icon">🔓</div>
+            <h2 class="modal-title" id="modalTitle">Access Granted</h2>
+            <p class="modal-text" id="modalText">You found the password.</p>
+            <div class="modal-time" id="modalTime"></div>
+            <a href="#" class="btn" id="nextBtn">Next Level</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
